@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Purple Pastel Theme -->
+    <color name="purple_dark">#4A2B8C</color>
+    <color name="purple_medium">#6B4DB5</color>
+    <color name="purple_light">#9B7FD4</color>
+    <color name="purple_pale">#D4C4F0</color>
+    <color name="purple_pastel">#E8DEFF</color>
+
+    <!-- Blue Pastel -->
+    <color name="blue_dark">#2B4B8C</color>
+    <color name="blue_medium">#4D6DB5</color>
+    <color name="blue_pastel">#7B9FD4</color>
+    <color name="blue_pale">#C4D4F0</color>
+    <color name="blue_very_pale">#DDE8FF</color>
+
+    <!-- Background -->
+    <color name="bg_light">#F5F0FF</color>
+    <color name="bg_card">#FFFFFF</color>
+
+    <!-- Status bar -->
+    <color name="statusBarColor">#4A2B8C</color>
+
+    <!-- Standard -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="accent">#03DAC5</color>
+
+    <color name="text_dark">#333333</color>
+    <color name="text_secondary">#777777</color>
+
+</resources>

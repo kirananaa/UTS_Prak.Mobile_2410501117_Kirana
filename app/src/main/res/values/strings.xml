@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UTS Mobile Programming</string>
+    <string name="makanan_title">Makanan Favorit Saya</string>
+    <string name="wisata_title">Destinasi Wisata Impian</string>
+</resources>
